@@ -1,0 +1,514 @@
+{
+    "source": "1699798282_480.mp4",
+    "language": "fr",
+    "language_probability": 0.9949982166290283,
+    "duration": 503.406,
+    "text": "C'est quoi l'intelligence artificielle ? Salut ! Alors moi je me suis penché sur cette histoire d'intelligence artificielle. C'est passionnant ! J'ai enquêté, j'ai parlé avec des spécialistes, des chercheuses, des chercheurs, j'ai lu des articles, j'ai assisté à des conférences, j'ai creusé, j'ai pioché, je suis allé jusque dans la tombe du pharaon ! En bref, je suis allé au bout du bout ! Attention, c'est du sérieux ! D'ailleurs, on a pensé à vous, puisqu'on vous a mis toutes les sources comme ça, vous pourrez aller vérifier par vous-même et surtout creuser les sujets qui vous intéressent. D'accord ? Alors c'est parti, allons-y ! Histoire d'algorithmes. Les algorithmes sont partout autour de nous. Recommandations de contenu sur Facebook ? Algorithmes. Localisation GPS qui m'informe des embouteillages ? Algorithmes. Reconnaissance des visages ? Algorithmes. Oui, mais les algorithmes, c'est quoi en fait ? Commençons par le commencement, l'informatique. L'informatique a pour objet le traitement de l'information de manière automatique, d'où son nom. Elle s'appuie sur des machines capables de traiter des données grâce à des... Algorithmes. Bien Théo, c'est bien ça, tu suis, ça fait plaisir. Maintenant, les algorithmes, arrêtez-moi si je me trompe, c'est un petit peu comme une recette de cuisine. C'est une série d'instructions à suivre dans un certain ordre pour effectuer une tâche de manière automatique, qui dit de manière automatique sans avoir besoin de comprendre ou de réfléchir. Et c'est parfait pour une machine. Une fois qu'on a cette liste d'instructions, on l'a traduit en langage compréhensible par un ordinateur et on obtient un programme informatique. Les ordinateurs exécutent parfaitement et très rapidement tout programme qui décrit un algorithme. Et c'est très puissant. D'ailleurs, dans les années 50, les chercheurs se sont mis à rêver. Ils ont imaginé des algorithmes qui rendraient les ordinateurs aussi intelligents que l'humain. Comme l'explique Nicolas Rougier, chercheur Inria, il y a eu de belles avancées jusqu'à la fin des années 70, puis on a déchanté. Les résultats promis n'arrivaient pas. Les fonds pour la recherche ont cessé d'affluer et on a connu un premier hiver de l'IA. Dix ans plus tard, on connaît un sursaut avec les systèmes experts qui tentent de reproduire le raisonnement d'un spécialiste comme un médecin. Mais il fallait entrer les connaissances des hommes dans les machines alors que ce qu'on voulait, c'était que les machines apprennent toutes seules. Un deuxième hiver de l'IA se produit. À la fin des années 90, coup de tonnerre, DiBlu, le super ordinateur d'IBM, bat le champion du monde d'échec, Gary Kasparov. Et en 2016, nouveau coup de tonnerre, un algorithme de Google bat un des meilleurs joueurs du monde de go alors que l'on n'imaginait pas ça possible avant plusieurs années. En fait, l'histoire de l'intelligence artificielle est une alternance de progrès très médiatique mais aussi de grosses déceptions. Là, nous sommes de nouveau en face de boom. Mais nos ordinateurs, ils sont devenus intelligents ou pas ? Ah, il faudrait clairement comprendre et définir ce qu'est l'intelligence biologique pour pouvoir définir en regard l'intelligence artificielle. Avant, être un excellent joueur d'échec était une manifestation d'intelligence. Aujourd'hui, ça ne suffit plus puisque la machine le fait mécaniquement. En fait, la définition de l'intelligence biologique suit l'évolution de l'intelligence artificielle. Et c'est passionnant comme question. Alors je vais tenter, toute proportion gardée, de vous expliquer aujourd'hui en 2020 ce qu'est l'intelligence biologique. Intelligence biologique. En même temps que l'intelligence artificielle sont nés les sciences cognitives qui étudient l'intelligence humaine. Elles ont permis d'identifier les différents mécanismes qui sont à l'œuvre dans le fonctionnement de la pensée. Cette pensée qui nous permet de percevoir, de parler, de bouger, de mémoriser, de raisonner, de planifier, de faire preuve d'abstraction parfois, ou de créativité pour les meilleurs d'entre nous. Ce sont nos fonctions cognitives. Pour simuler l'intelligence humaine, l'idée était de reproduire les fonctions cognitives pour y parvenir les chercheurs ont privilégié deux approches qui sont un peu à l'image de d'autres façons d'apprendre. Soit pas la transmission de connaissances, soit par tâtonnement, à partir de l'observation du monde et de l'expérimentation. Les deux sont complémentaires. L'approche symbolique essaie d'imiter comment l'humain résonne logiquement et utilise ses connaissances. Comme me l'explique Talita affirme Audrumonde, Dr Antineria, un certain nombre de savoirs ne sont transmis par un ensemble de connaissances, de règles, de procédures. C'est la manière privilégiée par les savoirs scolaires comme apprendre à poser une addition par exemple. Lorsque je pose une addition, je peux expliquer comment je m'y prends et tape par étape. Il est donc ensuite possible d'écrire un programme expliquant à la machine comment procéder et tape par étape. La machine pourra ensuite l'exécuter beaucoup plus rapidement que moi et sans erreur. Cette approche a donné les systèmes experts qui essayent de reproduire le raisonnement d'un spécialiste comme un médecin ou un juriste pour résoudre un problème. C'est cette approche là qui a eu le vent en poupe dans les années 80. D'autres savoirs naissent de l'expérience pour lesquels il est beaucoup plus difficile d'expliquer comment on s'y prend, comme par exemple faire du vélo ou reconnaître un chat. Je vais vous expliquer comment faire du vélo. C'est en pédalant que vous serez pédalés. Il faut que vous en fassiez l'expérience. Ça c'est l'autre approche, l'approche numérique ou connexionniste qui, elle, tente d'imiter comment l'humain apprend, par essais et erreurs à partir de ses expériences. C'est cette approche là qui est sur le devant de la scène aujourd'hui. Vous savez, l'apprentissage machine et les fameux réseaux de neurones. Ok, mais t'as toujours pas répondu à la vraie question. C'est quoi l'intelligence ? L'intelligence biologique ? Oh, j'y viens. Alors Frédéric Alexandre qui est chercheur en neurosciences computationnelle nous donne les éléments de réponse suivants. Être intelligent c'est savoir répondre rapidement à une situation complexe. Être intelligent c'est trouver la réponse satisfaisante plutôt que la réponse optimale. Être intelligent c'est savoir trouver ce qui est important dans une information. Être intelligent c'est savoir s'adapter si les conditions changent ou réagir à une situation après vous. Et tout ça en utilisant une stratégie caractéristique du vivant qui mélange émotions, motivations, créativité. La force et la spécificité de l'intelligence biologique que n'a pas l'intelligence artificielle c'est la complémentarité de ses aspects émotionnels et logiques. Ouais, du bon sens quoi. Si tu veux en fait pour éviter les fantasmes véhiculés par l'intelligence générale dont on est loin il vaudrait mieux parler d'intelligence artificielle au pluriel. Toutes les intelligences artificielles que nous croisons dans la vraie vie ne sont juste que très techniques et très spécifiques. Elles ne peuvent faire que la tâche pour laquelle elles ont été programmées ou paramétrées. Un programme qui bat le champion du monde d'échec. Ne sait pas reconnaître un canard en revanche pour une tâche précise. Elles sont ultra performantes et souvent meilleures que nous. Des labos à nos maisons. Ces dernières années l'intelligence artificielle est de nouveau rentrée dans une phase de développement exponentiel. C'est grâce à l'augmentation des données disponibles, à la puissance de calcul des ordinateurs mais aussi à l'optimisation des algorithmes bien entendu. Les programmes de reconnaissance vocale ou d'image ou de traduction dont on se moquait encore il y a quelques années souvenez-vous, fonctionnent désormais d'une manière qui peut être bluffante grâce à l'apprentissage automatique. L'intelligence artificielle est sortie des laboratoires. Elle infuse et impacte désormais tous les domaines de la société. De la finance à l'agriculture en passant par la médecine ou l'éducation jusqu'à nos maisons. Dans notre monde devenu numérique, nous fréquentons et utilisons chaque jour sans savoir de l'intelligence artificielle dans nos objets du quotidien. Appareils photos, mécanismes de recommandation sur les réseaux sociaux, enceintes connectées. Un monde d'algorithmes. Mais c'est bien nous humains qui devons décider de ce que les systèmes peuvent faire pour nous et non l'inverse. Et comme ces technologies façonnent profondément notre société, il est fondamental de comprendre comment elles marchent.",
+    "segments": [
+        {
+            "start": 0.0,
+            "end": 12.12,
+            "text": "C'est quoi l'intelligence artificielle ?"
+        },
+        {
+            "start": 12.12,
+            "end": 17.9,
+            "text": "Salut ! Alors moi je me suis penché sur cette histoire d'intelligence artificielle."
+        },
+        {
+            "start": 17.9,
+            "end": 22.02,
+            "text": "C'est passionnant ! J'ai enquêté, j'ai parlé avec des spécialistes, des chercheuses,"
+        },
+        {
+            "start": 22.02,
+            "end": 26.42,
+            "text": "des chercheurs, j'ai lu des articles, j'ai assisté à des conférences, j'ai creusé,"
+        },
+        {
+            "start": 26.42,
+            "end": 31.62,
+            "text": "j'ai pioché, je suis allé jusque dans la tombe du pharaon ! En bref, je suis allé"
+        },
+        {
+            "start": 31.62,
+            "end": 36.84,
+            "text": "au bout du bout ! Attention, c'est du sérieux ! D'ailleurs, on a pensé à vous, puisqu'on vous"
+        },
+        {
+            "start": 36.84,
+            "end": 41.1,
+            "text": "a mis toutes les sources comme ça, vous pourrez aller vérifier par vous-même et surtout creuser"
+        },
+        {
+            "start": 41.1,
+            "end": 45.1,
+            "text": "les sujets qui vous intéressent. D'accord ? Alors c'est parti, allons-y !"
+        },
+        {
+            "start": 45.1,
+            "end": 52.84,
+            "text": "Histoire d'algorithmes. Les algorithmes sont partout autour de nous."
+        },
+        {
+            "start": 52.84,
+            "end": 55.96,
+            "text": "Recommandations de contenu sur Facebook ? Algorithmes."
+        },
+        {
+            "start": 55.96,
+            "end": 60.52,
+            "text": "Localisation GPS qui m'informe des embouteillages ? Algorithmes."
+        },
+        {
+            "start": 60.96,
+            "end": 62.64,
+            "text": "Reconnaissance des visages ? Algorithmes."
+        },
+        {
+            "start": 62.64,
+            "end": 68.48,
+            "text": "Oui, mais les algorithmes, c'est quoi en fait ? Commençons par le commencement, l'informatique."
+        },
+        {
+            "start": 68.48,
+            "end": 73.24,
+            "text": "L'informatique a pour objet le traitement de l'information de manière automatique,"
+        },
+        {
+            "start": 73.24,
+            "end": 77.96,
+            "text": "d'où son nom. Elle s'appuie sur des machines capables de traiter des données grâce à des..."
+        },
+        {
+            "start": 77.96,
+            "end": 78.96,
+            "text": "Algorithmes."
+        },
+        {
+            "start": 78.96,
+            "end": 83.76,
+            "text": "Bien Théo, c'est bien ça, tu suis, ça fait plaisir. Maintenant, les algorithmes,"
+        },
+        {
+            "start": 83.76,
+            "end": 88.6,
+            "text": "arrêtez-moi si je me trompe, c'est un petit peu comme une recette de cuisine."
+        },
+        {
+            "start": 89.12,
+            "end": 92.88,
+            "text": "C'est une série d'instructions à suivre dans un certain ordre pour effectuer une tâche de"
+        },
+        {
+            "start": 92.88,
+            "end": 98.2,
+            "text": "manière automatique, qui dit de manière automatique sans avoir besoin de comprendre ou de réfléchir."
+        },
+        {
+            "start": 98.2,
+            "end": 99.96,
+            "text": "Et c'est parfait pour une machine."
+        },
+        {
+            "start": 99.96,
+            "end": 104.8,
+            "text": "Une fois qu'on a cette liste d'instructions, on l'a traduit en langage compréhensible par"
+        },
+        {
+            "start": 104.8,
+            "end": 111.6,
+            "text": "un ordinateur et on obtient un programme informatique. Les ordinateurs exécutent parfaitement et"
+        },
+        {
+            "start": 111.6,
+            "end": 116.12,
+            "text": "très rapidement tout programme qui décrit un algorithme. Et c'est très puissant."
+        },
+        {
+            "start": 116.12,
+            "end": 121.08,
+            "text": "D'ailleurs, dans les années 50, les chercheurs se sont mis à rêver. Ils ont imaginé des"
+        },
+        {
+            "start": 121.08,
+            "end": 125.04,
+            "text": "algorithmes qui rendraient les ordinateurs aussi intelligents que l'humain."
+        },
+        {
+            "start": 125.04,
+            "end": 129.88,
+            "text": "Comme l'explique Nicolas Rougier, chercheur Inria, il y a eu de belles avancées jusqu'à"
+        },
+        {
+            "start": 129.88,
+            "end": 134.52,
+            "text": "la fin des années 70, puis on a déchanté. Les résultats promis n'arrivaient pas."
+        },
+        {
+            "start": 134.52,
+            "end": 138.96,
+            "text": "Les fonds pour la recherche ont cessé d'affluer et on a connu un premier hiver de l'IA."
+        },
+        {
+            "start": 138.96,
+            "end": 143.56,
+            "text": "Dix ans plus tard, on connaît un sursaut avec les systèmes experts qui tentent de"
+        },
+        {
+            "start": 143.56,
+            "end": 147.8,
+            "text": "reproduire le raisonnement d'un spécialiste comme un médecin. Mais il fallait entrer les"
+        },
+        {
+            "start": 147.8,
+            "end": 151.24,
+            "text": "connaissances des hommes dans les machines alors que ce qu'on voulait, c'était que les"
+        },
+        {
+            "start": 151.24,
+            "end": 154.48,
+            "text": "machines apprennent toutes seules. Un deuxième hiver de l'IA se produit."
+        },
+        {
+            "start": 154.48,
+            "end": 160.4,
+            "text": "À la fin des années 90, coup de tonnerre, DiBlu, le super ordinateur d'IBM, bat le"
+        },
+        {
+            "start": 160.4,
+            "end": 165.6,
+            "text": "champion du monde d'échec, Gary Kasparov. Et en 2016, nouveau coup de tonnerre, un"
+        },
+        {
+            "start": 165.6,
+            "end": 169.24,
+            "text": "algorithme de Google bat un des meilleurs joueurs du monde de go alors que l'on"
+        },
+        {
+            "start": 169.32,
+            "end": 171.12,
+            "text": "n'imaginait pas ça possible avant plusieurs années."
+        },
+        {
+            "start": 171.12,
+            "end": 177.8,
+            "text": "En fait, l'histoire de l'intelligence artificielle est une alternance de progrès très médiatique"
+        },
+        {
+            "start": 177.8,
+            "end": 181.2,
+            "text": "mais aussi de grosses déceptions. Là, nous sommes de nouveau en face de boom."
+        },
+        {
+            "start": 181.2,
+            "end": 184.56,
+            "text": "Mais nos ordinateurs, ils sont devenus intelligents ou pas ?"
+        },
+        {
+            "start": 184.56,
+            "end": 189.96,
+            "text": "Ah, il faudrait clairement comprendre et définir ce qu'est l'intelligence biologique pour pouvoir"
+        },
+        {
+            "start": 189.96,
+            "end": 195.2,
+            "text": "définir en regard l'intelligence artificielle. Avant, être un excellent joueur d'échec"
+        },
+        {
+            "start": 195.24,
+            "end": 200.24,
+            "text": "était une manifestation d'intelligence. Aujourd'hui, ça ne suffit plus puisque la machine"
+        },
+        {
+            "start": 200.24,
+            "end": 205.2,
+            "text": "le fait mécaniquement. En fait, la définition de l'intelligence biologique suit l'évolution"
+        },
+        {
+            "start": 205.2,
+            "end": 209.48,
+            "text": "de l'intelligence artificielle. Et c'est passionnant comme question. Alors je vais tenter,"
+        },
+        {
+            "start": 209.48,
+            "end": 214.48,
+            "text": "toute proportion gardée, de vous expliquer aujourd'hui en 2020 ce qu'est l'intelligence"
+        },
+        {
+            "start": 214.48,
+            "end": 220.28,
+            "text": "biologique. Intelligence biologique. En même temps que l'intelligence artificielle"
+        },
+        {
+            "start": 220.36,
+            "end": 226.04,
+            "text": "sont nés les sciences cognitives qui étudient l'intelligence humaine. Elles ont permis d'identifier"
+        },
+        {
+            "start": 226.04,
+            "end": 230.52,
+            "text": "les différents mécanismes qui sont à l'œuvre dans le fonctionnement de la pensée. Cette pensée"
+        },
+        {
+            "start": 230.52,
+            "end": 237.0,
+            "text": "qui nous permet de percevoir, de parler, de bouger, de mémoriser, de raisonner, de planifier,"
+        },
+        {
+            "start": 237.0,
+            "end": 240.76,
+            "text": "de faire preuve d'abstraction parfois, ou de créativité pour les meilleurs d'entre nous."
+        },
+        {
+            "start": 240.76,
+            "end": 245.4,
+            "text": "Ce sont nos fonctions cognitives. Pour simuler l'intelligence humaine,"
+        },
+        {
+            "start": 245.4,
+            "end": 250.28,
+            "text": "l'idée était de reproduire les fonctions cognitives pour y parvenir les chercheurs ont"
+        },
+        {
+            "start": 250.28,
+            "end": 254.2,
+            "text": "privilégié deux approches qui sont un peu à l'image de d'autres façons d'apprendre."
+        },
+        {
+            "start": 254.2,
+            "end": 258.84,
+            "text": "Soit pas la transmission de connaissances, soit par tâtonnement, à partir de l'observation du"
+        },
+        {
+            "start": 258.84,
+            "end": 265.24,
+            "text": "monde et de l'expérimentation. Les deux sont complémentaires. L'approche symbolique essaie"
+        },
+        {
+            "start": 265.24,
+            "end": 270.2,
+            "text": "d'imiter comment l'humain résonne logiquement et utilise ses connaissances. Comme me l'explique"
+        },
+        {
+            "start": 270.2,
+            "end": 274.48,
+            "text": "Talita affirme Audrumonde, Dr Antineria, un certain nombre de savoirs ne sont transmis"
+        },
+        {
+            "start": 274.48,
+            "end": 279.84,
+            "text": "par un ensemble de connaissances, de règles, de procédures. C'est la manière privilégiée par"
+        },
+        {
+            "start": 279.84,
+            "end": 283.84,
+            "text": "les savoirs scolaires comme apprendre à poser une addition par exemple. Lorsque je pose une"
+        },
+        {
+            "start": 283.84,
+            "end": 288.48,
+            "text": "addition, je peux expliquer comment je m'y prends et tape par étape. Il est donc ensuite possible"
+        },
+        {
+            "start": 288.48,
+            "end": 293.84,
+            "text": "d'écrire un programme expliquant à la machine comment procéder et tape par étape. La machine"
+        },
+        {
+            "start": 293.84,
+            "end": 298.84,
+            "text": "pourra ensuite l'exécuter beaucoup plus rapidement que moi et sans erreur. Cette"
+        },
+        {
+            "start": 298.84,
+            "end": 302.2,
+            "text": "approche a donné les systèmes experts qui essayent de reproduire le raisonnement"
+        },
+        {
+            "start": 302.24,
+            "end": 307.16,
+            "text": "d'un spécialiste comme un médecin ou un juriste pour résoudre un problème. C'est cette approche"
+        },
+        {
+            "start": 307.16,
+            "end": 313.04,
+            "text": "là qui a eu le vent en poupe dans les années 80. D'autres savoirs naissent de l'expérience pour"
+        },
+        {
+            "start": 313.04,
+            "end": 317.12,
+            "text": "lesquels il est beaucoup plus difficile d'expliquer comment on s'y prend, comme par exemple faire"
+        },
+        {
+            "start": 317.12,
+            "end": 321.48,
+            "text": "du vélo ou reconnaître un chat. Je vais vous expliquer comment faire du vélo. C'est"
+        },
+        {
+            "start": 321.48,
+            "end": 326.48,
+            "text": "en pédalant que vous serez pédalés. Il faut que vous en fassiez l'expérience. Ça c'est"
+        },
+        {
+            "start": 326.48,
+            "end": 330.68,
+            "text": "l'autre approche, l'approche numérique ou connexionniste qui, elle, tente d'imiter"
+        },
+        {
+            "start": 330.68,
+            "end": 336.2,
+            "text": "comment l'humain apprend, par essais et erreurs à partir de ses expériences. C'est cette approche"
+        },
+        {
+            "start": 336.2,
+            "end": 341.2,
+            "text": "là qui est sur le devant de la scène aujourd'hui. Vous savez, l'apprentissage machine et les fameux"
+        },
+        {
+            "start": 341.2,
+            "end": 345.72,
+            "text": "réseaux de neurones. Ok, mais t'as toujours pas répondu à la vraie question. C'est quoi"
+        },
+        {
+            "start": 345.72,
+            "end": 350.92,
+            "text": "l'intelligence ? L'intelligence biologique ? Oh, j'y viens. Alors Frédéric Alexandre qui est"
+        },
+        {
+            "start": 350.92,
+            "end": 354.88,
+            "text": "chercheur en neurosciences computationnelle nous donne les éléments de réponse suivants."
+        },
+        {
+            "start": 354.88,
+            "end": 360.28,
+            "text": "Être intelligent c'est savoir répondre rapidement à une situation complexe. Être"
+        },
+        {
+            "start": 360.28,
+            "end": 366.68,
+            "text": "intelligent c'est trouver la réponse satisfaisante plutôt que la réponse optimale. Être intelligent"
+        },
+        {
+            "start": 366.68,
+            "end": 371.6,
+            "text": "c'est savoir trouver ce qui est important dans une information. Être intelligent c'est savoir s'adapter"
+        },
+        {
+            "start": 371.6,
+            "end": 376.8,
+            "text": "si les conditions changent ou réagir à une situation après vous. Et tout ça en utilisant"
+        },
+        {
+            "start": 376.8,
+            "end": 382.0,
+            "text": "une stratégie caractéristique du vivant qui mélange émotions, motivations, créativité. La"
+        },
+        {
+            "start": 382.0,
+            "end": 387.32,
+            "text": "force et la spécificité de l'intelligence biologique que n'a pas l'intelligence artificielle c'est"
+        },
+        {
+            "start": 387.32,
+            "end": 393.2,
+            "text": "la complémentarité de ses aspects émotionnels et logiques. Ouais, du bon sens quoi. Si tu veux en"
+        },
+        {
+            "start": 393.2,
+            "end": 398.88,
+            "text": "fait pour éviter les fantasmes véhiculés par l'intelligence générale dont on est loin il vaudrait"
+        },
+        {
+            "start": 398.88,
+            "end": 403.68,
+            "text": "mieux parler d'intelligence artificielle au pluriel. Toutes les intelligences artificielles que"
+        },
+        {
+            "start": 403.68,
+            "end": 408.92,
+            "text": "nous croisons dans la vraie vie ne sont juste que très techniques et très spécifiques. Elles ne"
+        },
+        {
+            "start": 408.92,
+            "end": 413.56,
+            "text": "peuvent faire que la tâche pour laquelle elles ont été programmées ou paramétrées. Un programme"
+        },
+        {
+            "start": 413.56,
+            "end": 419.28,
+            "text": "qui bat le champion du monde d'échec. Ne sait pas reconnaître un canard en revanche pour une tâche"
+        },
+        {
+            "start": 419.28,
+            "end": 429.14,
+            "text": "précise. Elles sont ultra performantes et souvent meilleures que nous. Des labos à nos maisons."
+        },
+        {
+            "start": 429.14,
+            "end": 434.7,
+            "text": "Ces dernières années l'intelligence artificielle est de nouveau rentrée dans une phase de"
+        },
+        {
+            "start": 434.7,
+            "end": 438.46,
+            "text": "développement exponentiel. C'est grâce à l'augmentation des données disponibles,"
+        },
+        {
+            "start": 438.46,
+            "end": 442.9,
+            "text": "à la puissance de calcul des ordinateurs mais aussi à l'optimisation des algorithmes"
+        },
+        {
+            "start": 442.9,
+            "end": 448.1,
+            "text": "bien entendu. Les programmes de reconnaissance vocale ou d'image ou de traduction dont on"
+        },
+        {
+            "start": 448.1,
+            "end": 452.38,
+            "text": "se moquait encore il y a quelques années souvenez-vous, fonctionnent désormais d'une manière qui peut"
+        },
+        {
+            "start": 452.38,
+            "end": 458.26,
+            "text": "être bluffante grâce à l'apprentissage automatique. L'intelligence artificielle est sortie des"
+        },
+        {
+            "start": 458.26,
+            "end": 463.06,
+            "text": "laboratoires. Elle infuse et impacte désormais tous les domaines de la société. De la finance à"
+        },
+        {
+            "start": 463.06,
+            "end": 468.14,
+            "text": "l'agriculture en passant par la médecine ou l'éducation jusqu'à nos maisons. Dans notre"
+        },
+        {
+            "start": 468.14,
+            "end": 472.82,
+            "text": "monde devenu numérique, nous fréquentons et utilisons chaque jour sans savoir de l'intelligence"
+        },
+        {
+            "start": 472.82,
+            "end": 477.78,
+            "text": "artificielle dans nos objets du quotidien. Appareils photos, mécanismes de recommandation sur les réseaux"
+        },
+        {
+            "start": 477.78,
+            "end": 483.74,
+            "text": "sociaux, enceintes connectées. Un monde d'algorithmes. Mais c'est bien nous humains qui devons"
+        },
+        {
+            "start": 483.74,
+            "end": 489.06,
+            "text": "décider de ce que les systèmes peuvent faire pour nous et non l'inverse. Et comme ces technologies"
+        },
+        {
+            "start": 489.06,
+            "end": 493.82,
+            "text": "façonnent profondément notre société, il est fondamental de comprendre comment elles marchent."
+        }
+    ]
+}

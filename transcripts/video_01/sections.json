@@ -1,0 +1,71 @@
+{
+    "source": "1699798282_480.mp4",
+    "language": "fr",
+    "duration": 503.406,
+    "number_of_sections": 9,
+    "sections": [
+        {
+            "section_id": 1,
+            "title": "Introduction à l'intelligence artificielle",
+            "start": 0.0,
+            "end": 45.1,
+            "text": "C'est quoi l'intelligence artificielle ? Salut ! Alors moi je me suis penché sur cette histoire d'intelligence artificielle. C'est passionnant ! J'ai enquêté, j'ai parlé avec des spécialistes, des chercheuses, des chercheurs, j'ai lu des articles, j'ai assisté à des conférences, j'ai creusé, j'ai pioché, je suis allé jusque dans la tombe du pharaon ! En bref, je suis allé au bout du bout ! Attention, c'est du sérieux ! D'ailleurs, on a pensé à vous, puisqu'on vous a mis toutes les sources comme ça, vous pourrez aller vérifier par vous-même et surtout creuser les sujets qui vous intéressent. D'accord ? Alors c'est parti, allons-y !"
+        },
+        {
+            "section_id": 2,
+            "title": "Qu'est-ce qu'un algorithme ?",
+            "start": 45.1,
+            "end": 116.12,
+            "text": "Histoire d'algorithmes. Les algorithmes sont partout autour de nous. Recommandations de contenu sur Facebook ? Algorithmes. Localisation GPS qui m'informe des embouteillages ? Algorithmes. Reconnaissance des visages ? Algorithmes. Oui, mais les algorithmes, c'est quoi en fait ? Commençons par le commencement, l'informatique. L'informatique a pour objet le traitement de l'information de manière automatique, d'où son nom. Elle s'appuie sur des machines capables de traiter des données grâce à des... Algorithmes. Bien Théo, c'est bien ça, tu suis, ça fait plaisir. Maintenant, les algorithmes, arrêtez-moi si je me trompe, c'est un petit peu comme une recette de cuisine. C'est une série d'instructions à suivre dans un certain ordre pour effectuer une tâche de manière automatique, qui dit de manière automatique sans avoir besoin de comprendre ou de réfléchir. Et c'est parfait pour une machine. Une fois qu'on a cette liste d'instructions, on l'a traduit en langage compréhensible par un ordinateur et on obtient un programme informatique. Les ordinateurs exécutent parfaitement et très rapidement tout programme qui décrit un algorithme. Et c'est très puissant."
+        },
+        {
+            "section_id": 3,
+            "title": "Histoire et évolution de l'intelligence artificielle",
+            "start": 116.12,
+            "end": 181.2,
+            "text": "D'ailleurs, dans les années 50, les chercheurs se sont mis à rêver. Ils ont imaginé des algorithmes qui rendraient les ordinateurs aussi intelligents que l'humain. Comme l'explique Nicolas Rougier, chercheur Inria, il y a eu de belles avancées jusqu'à la fin des années 70, puis on a déchanté. Les résultats promis n'arrivaient pas. Les fonds pour la recherche ont cessé d'affluer et on a connu un premier hiver de l'IA. Dix ans plus tard, on connaît un sursaut avec les systèmes experts qui tentent de reproduire le raisonnement d'un spécialiste comme un médecin. Mais il fallait entrer les connaissances des hommes dans les machines alors que ce qu'on voulait, c'était que les machines apprennent toutes seules. Un deuxième hiver de l'IA se produit. À la fin des années 90, coup de tonnerre, DiBlu, le super ordinateur d'IBM, bat le champion du monde d'échec, Gary Kasparov. Et en 2016, nouveau coup de tonnerre, un algorithme de Google bat un des meilleurs joueurs du monde de go alors que l'on n'imaginait pas ça possible avant plusieurs années. En fait, l'histoire de l'intelligence artificielle est une alternance de progrès très médiatique mais aussi de grosses déceptions. Là, nous sommes de nouveau en face de boom."
+        },
+        {
+            "section_id": 4,
+            "title": "Intelligence biologique et fonctions cognitives",
+            "start": 181.2,
+            "end": 254.2,
+            "text": "Mais nos ordinateurs, ils sont devenus intelligents ou pas ? Ah, il faudrait clairement comprendre et définir ce qu'est l'intelligence biologique pour pouvoir définir en regard l'intelligence artificielle. Avant, être un excellent joueur d'échec était une manifestation d'intelligence. Aujourd'hui, ça ne suffit plus puisque la machine le fait mécaniquement. En fait, la définition de l'intelligence biologique suit l'évolution de l'intelligence artificielle. Et c'est passionnant comme question. Alors je vais tenter, toute proportion gardée, de vous expliquer aujourd'hui en 2020 ce qu'est l'intelligence biologique. Intelligence biologique. En même temps que l'intelligence artificielle sont nés les sciences cognitives qui étudient l'intelligence humaine. Elles ont permis d'identifier les différents mécanismes qui sont à l'œuvre dans le fonctionnement de la pensée. Cette pensée qui nous permet de percevoir, de parler, de bouger, de mémoriser, de raisonner, de planifier, de faire preuve d'abstraction parfois, ou de créativité pour les meilleurs d'entre nous. Ce sont nos fonctions cognitives. Pour simuler l'intelligence humaine, l'idée était de reproduire les fonctions cognitives pour y parvenir les chercheurs ont privilégié deux approches qui sont un peu à l'image de d'autres façons d'apprendre."
+        },
+        {
+            "section_id": 5,
+            "title": "L'approche symbolique et les systèmes experts",
+            "start": 254.2,
+            "end": 313.04,
+            "text": "Soit pas la transmission de connaissances, soit par tâtonnement, à partir de l'observation du monde et de l'expérimentation. Les deux sont complémentaires. L'approche symbolique essaie d'imiter comment l'humain résonne logiquement et utilise ses connaissances. Comme me l'explique Talita affirme Audrumonde, Dr Antineria, un certain nombre de savoirs ne sont transmis par un ensemble de connaissances, de règles, de procédures. C'est la manière privilégiée par les savoirs scolaires comme apprendre à poser une addition par exemple. Lorsque je pose une addition, je peux expliquer comment je m'y prends et tape par étape. Il est donc ensuite possible d'écrire un programme expliquant à la machine comment procéder et tape par étape. La machine pourra ensuite l'exécuter beaucoup plus rapidement que moi et sans erreur. Cette approche a donné les systèmes experts qui essayent de reproduire le raisonnement d'un spécialiste comme un médecin ou un juriste pour résoudre un problème. C'est cette approche là qui a eu le vent en poupe dans les années 80. D'autres savoirs naissent de l'expérience pour"
+        },
+        {
+            "section_id": 6,
+            "title": "L'approche numérique ou connexionniste",
+            "start": 313.04,
+            "end": 345.72,
+            "text": "lesquels il est beaucoup plus difficile d'expliquer comment on s'y prend, comme par exemple faire du vélo ou reconnaître un chat. Je vais vous expliquer comment faire du vélo. C'est en pédalant que vous serez pédalés. Il faut que vous en fassiez l'expérience. Ça c'est l'autre approche, l'approche numérique ou connexionniste qui, elle, tente d'imiter comment l'humain apprend, par essais et erreurs à partir de ses expériences. C'est cette approche là qui est sur le devant de la scène aujourd'hui. Vous savez, l'apprentissage machine et les fameux réseaux de neurones. Ok, mais t'as toujours pas répondu à la vraie question. C'est quoi"
+        },
+        {
+            "section_id": 7,
+            "title": "Qu'est-ce que l'intelligence biologique ?",
+            "start": 345.72,
+            "end": 393.2,
+            "text": "l'intelligence ? L'intelligence biologique ? Oh, j'y viens. Alors Frédéric Alexandre qui est chercheur en neurosciences computationnelle nous donne les éléments de réponse suivants. Être intelligent c'est savoir répondre rapidement à une situation complexe. Être intelligent c'est trouver la réponse satisfaisante plutôt que la réponse optimale. Être intelligent c'est savoir trouver ce qui est important dans une information. Être intelligent c'est savoir s'adapter si les conditions changent ou réagir à une situation après vous. Et tout ça en utilisant une stratégie caractéristique du vivant qui mélange émotions, motivations, créativité. La force et la spécificité de l'intelligence biologique que n'a pas l'intelligence artificielle c'est la complémentarité de ses aspects émotionnels et logiques. Ouais, du bon sens quoi. Si tu veux en"
+        },
+        {
+            "section_id": 8,
+            "title": "Les limites et la spécialisation de l'IA",
+            "start": 393.2,
+            "end": 429.14,
+            "text": "fait pour éviter les fantasmes véhiculés par l'intelligence générale dont on est loin il vaudrait mieux parler d'intelligence artificielle au pluriel. Toutes les intelligences artificielles que nous croisons dans la vraie vie ne sont juste que très techniques et très spécifiques. Elles ne peuvent faire que la tâche pour laquelle elles ont été programmées ou paramétrées. Un programme qui bat le champion du monde d'échec. Ne sait pas reconnaître un canard en revanche pour une tâche précise. Elles sont ultra performantes et souvent meilleures que nous. Des labos à nos maisons."
+        },
+        {
+            "section_id": 9,
+            "title": "Développement et applications de l'IA dans la société",
+            "start": 429.14,
+            "end": 493.82,
+            "text": "Ces dernières années l'intelligence artificielle est de nouveau rentrée dans une phase de développement exponentiel. C'est grâce à l'augmentation des données disponibles, à la puissance de calcul des ordinateurs mais aussi à l'optimisation des algorithmes bien entendu. Les programmes de reconnaissance vocale ou d'image ou de traduction dont on se moquait encore il y a quelques années souvenez-vous, fonctionnent désormais d'une manière qui peut être bluffante grâce à l'apprentissage automatique. L'intelligence artificielle est sortie des laboratoires. Elle infuse et impacte désormais tous les domaines de la société. De la finance à l'agriculture en passant par la médecine ou l'éducation jusqu'à nos maisons. Dans notre monde devenu numérique, nous fréquentons et utilisons chaque jour sans savoir de l'intelligence artificielle dans nos objets du quotidien. Appareils photos, mécanismes de recommandation sur les réseaux sociaux, enceintes connectées. Un monde d'algorithmes. Mais c'est bien nous humains qui devons décider de ce que les systèmes peuvent faire pour nous et non l'inverse. Et comme ces technologies façonnent profondément notre société, il est fondamental de comprendre comment elles marchent."
+        }
+    ]
+}
