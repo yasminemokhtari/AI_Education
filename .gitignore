@@ -1,0 +1,23 @@
+# Original videos and audio
+videos/
+audio/
+
+# Transcriptions and generated data
+transcripts/
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
