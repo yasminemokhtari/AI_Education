@@ -1,0 +1,224 @@
+{
+  "benchmark_name": "YouTube Neural Networks Retrieval Benchmark",
+  "version": "1.0",
+  "description": "Preliminary graded relevance annotations for 12 questions over YouTube videos 01-03.",
+  "relevance_scale": {
+    "0": "Not relevant",
+    "1": "Useful complementary context",
+    "2": "Direct answer"
+  },
+  "questions": [
+    {
+      "question_id": "Q01",
+      "video_id": "youtube_01",
+      "language": "en",
+      "question": "How are the activations of neurons in one layer determined by the previous layer?",
+      "relevant_chunks": {
+        "youtube_01_C7": 2,
+        "youtube_01_C8": 2,
+        "youtube_01_C6": 0,
+        "youtube_01_C16": 2,
+        "youtube_01_C20": 2,
+        "youtube_02_C2": 2,
+        "youtube_02_C15": 0,
+        "youtube_03_C9": 2
+      }
+    },
+    {
+      "question_id": "Q02",
+      "video_id": "youtube_01",
+      "language": "en",
+      "question": "How can successive neural network layers recognize handwritten digits through increasingly complex features?",
+      "relevant_chunks": {
+        "youtube_01_C9": 2,
+        "youtube_01_C10": 2,
+        "youtube_01_C11": 2,
+        "youtube_01_C12": 1,
+        "youtube_01_C6": 1,
+        "youtube_01_C22": 1,
+        "youtube_02_C2": 2,
+        "youtube_02_C3": 2,
+        "youtube_02_C4": 0,
+        "youtube_03_C19": 0
+      }
+    },
+    {
+      "question_id": "Q03",
+      "video_id": "youtube_01",
+      "language": "en",
+      "question": "What are the roles of weights and biases in determining a neuron's activation?",
+      "relevant_chunks": {
+        "youtube_01_C13": 2,
+        "youtube_01_C14": 1,
+        "youtube_01_C15": 1,
+        "youtube_01_C16": 2,
+        "youtube_01_C17": 1,
+        "youtube_01_C20": 2,
+        "youtube_02_C2": 2,
+        "youtube_02_C15": 0,
+        "youtube_03_C9": 2,
+        "youtube_03_C12": 1,
+        "youtube_01_C7": 0
+      }
+    },
+    {
+      "question_id": "Q04",
+      "video_id": "youtube_01",
+      "language": "en",
+      "question": "What is the difference between sigmoid and ReLU activation functions, and why is ReLU commonly used in modern neural networks?",
+      "relevant_chunks": {
+        "youtube_01_C15": 2,
+        "youtube_01_C16": 1,
+        "youtube_01_C25": 2,
+        "youtube_02_C2": 1,
+        "youtube_02_C14": 0,
+        "youtube_03_C1": 0,
+        "youtube_03_C9": 1
+      }
+    },
+    {
+      "question_id": "Q05",
+      "video_id": "youtube_02",
+      "language": "en",
+      "question": "How does the cost function measure the performance of a neural network?",
+      "relevant_chunks": {
+        "youtube_02_C5": 1,
+        "youtube_02_C6": 2,
+        "youtube_02_C7": 2,
+        "youtube_02_C8": 1,
+        "youtube_02_C18": 2,
+        "youtube_02_C13": 2,
+        "youtube_02_C14": 1,
+        "youtube_02_C3": 0,
+        "youtube_02_C2": 0,
+        "youtube_03_C3": 1,
+        "youtube_03_C2": 2
+      }
+    },
+    {
+      "question_id": "Q06",
+      "video_id": "youtube_02",
+      "language": "en",
+      "question": "How does gradient descent find a local minimum of a function?",
+      "relevant_chunks": {
+        "youtube_02_C9": 2,
+        "youtube_02_C10": 2,
+        "youtube_02_C15": 2,
+        "youtube_02_C12": 2,
+        "youtube_02_C13": 2,
+        "youtube_03_C17": 2,
+        "youtube_03_C2": 1,
+        "youtube_02_C17": 1
+      }
+    },
+    {
+      "question_id": "Q07",
+      "video_id": "youtube_02",
+      "language": "en",
+      "question": "What does the gradient vector represent in a multivariable function?",
+      "relevant_chunks": {
+        "youtube_02_C11": 2,
+        "youtube_02_C12": 2,
+        "youtube_02_C13": 2,
+        "youtube_02_C17": 2,
+        "youtube_02_C16": 2,
+        "youtube_03_C4": 1,
+        "youtube_01_C21": 0
+      }
+    },
+    {
+      "question_id": "Q08",
+      "video_id": "youtube_02",
+      "language": "en",
+      "question": "Why can a neural network memorize its training data without learning patterns that generalize to unseen examples?",
+      "relevant_chunks": {
+        "youtube_02_C18": 2,
+        "youtube_02_C19": 2,
+        "youtube_02_C20": 1,
+        "youtube_02_C27": 2,
+        "youtube_02_C28": 1,
+        "youtube_02_C3": 2,
+        "youtube_02_C6": 1,
+        "youtube_02_C14": 0,
+        "youtube_03_C7": 0,
+        "youtube_03_C19": 0,
+        "youtube_03_C15": 0,
+        "youtube_02_C5": 0,
+        "youtube_02_C4": 1
+      }
+    },
+    {
+      "question_id": "Q09",
+      "video_id": "youtube_03",
+      "language": "en",
+      "question": "How does a training example influence the output activations?",
+      "relevant_chunks": {
+        "youtube_03_C7": 2,
+        "youtube_03_C8": 2,
+        "youtube_03_C9": 1,
+        "youtube_02_C6": 2,
+        "youtube_01_C8": 1,
+        "youtube_03_C10": 2,
+        "youtube_03_C15": 0,
+        "youtube_02_C5": 1,
+        "youtube_01_C20": 1
+      }
+    },
+    {
+      "question_id": "Q10",
+      "video_id": "youtube_03",
+      "language": "en",
+      "question": "For a single training example, how does backpropagation determine the desired changes to the output layer's weights and bias?",
+      "relevant_chunks": {
+        "youtube_03_C9": 2,
+        "youtube_03_C10": 2,
+        "youtube_03_C11": 1,
+        "youtube_03_C14": 1,
+        "youtube_03_C7": 2,
+        "youtube_03_C8": 2,
+        "youtube_03_C17": 2,
+        "youtube_03_C6": 1,
+        "youtube_02_C14": 1,
+        "youtube_02_C16": 1,
+        "youtube_03_C13": 0
+      }
+    },
+    {
+      "question_id": "Q11",
+      "video_id": "youtube_03",
+      "language": "en",
+      "question": "Why are the contributions from all output neurons combined when adjusting the previous hidden layer?",
+      "relevant_chunks": {
+        "youtube_03_C12": 2,
+        "youtube_03_C13": 2,
+        "youtube_03_C14": 1,
+        "youtube_03_C9": 1,
+        "youtube_01_C20": 1,
+        "youtube_01_C17": 0,
+        "youtube_02_C2": 1,
+        "youtube_01_C6": 0,
+        "youtube_02_C15": 0,
+        "youtube_02_C21": 0,
+        "youtube_01_C22": 0
+      }
+    },
+    {
+      "question_id": "Q12",
+      "video_id": "youtube_03",
+      "language": "en",
+      "question": "Why are mini-batches used during training?",
+      "relevant_chunks": {
+        "youtube_03_C15": 2,
+        "youtube_03_C16": 1,
+        "youtube_03_C17": 2,
+        "youtube_03_C7": 1,
+        "youtube_02_C27": 0,
+        "youtube_02_C28": 0,
+        "youtube_03_C10": 0,
+        "youtube_02_C5": 0,
+        "youtube_03_C14": 1,
+        "youtube_01_C25": 0
+      }
+    }
+  ]
+}

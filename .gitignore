@@ -21,3 +21,6 @@ env/
 # IDE
 .vscode/
 .idea/
+# Generated YouTube embeddings (metadata contains source transcript text)
+embeddings/youtube_neural_networks/
+embeddings/youtube_neural_networks_e5/
